@@ -1,6 +1,6 @@
 
 <img src="https://github.com/nmsu-cs/project-swift-sorcerers/assets/123407190/037ae417-0213-443d-aa0d-46774138dd86" alt="alt text" width="300" height="300">
-<img src="https://github.com/nmsu-cs/project-swift-sorcerers/assets/123407190/57af7016-f61b-4c30-996a-fd501682903a" alt="alt text" height="300"> **Mock up frontend**
+<img src="https://github.com/nmsu-cs/project-swift-sorcerers/assets/123407190/57af7016-f61b-4c30-996a-fd501682903a" alt="alt text" height="300"> **Frontend mock up**
 
 
 

@@ -3,7 +3,7 @@
 ## User Story 1 (2 Points)
 **As a** music producer/writer/engineer, **I want** a place where I can easily keep track of my song projects. **So that** I can manage my music more efficiently.
 
-Acceptance test
+Acceptance test:
 
 * **Given** the user is logged into the system,
 
@@ -39,6 +39,8 @@ song key, rating, etc.
 ## User Story 3 (2 Points)
 **As a** music producer/writer/engineer, **I want** a place that easily organizes all the
 information about each individual project **so that** I can easily see information about a song
+
+Acceptance test:
 
 * **Given** the user is logged into the system
 
@@ -82,6 +84,8 @@ Acceptance test:
 
 ## User Story 7 (2 Points)
 **As a** music producer/writer/musician, **I want** a way to change the color themes while looking at my projects **so that** it could be visually pleasing.
+
+Acceptance test:
 
 * **Given** The platform,
 

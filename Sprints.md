@@ -1,4 +1,4 @@
-Sprint 1: ------------------------------------------------------------------------------------------------------------------------------------
+Sprint 1: -----------------------------------------------------------------------------------------------------------------
 Sprint dates: 3/18/24 - 3/26/24
 Sprint goals: Our goals are to solidify our decision on what application we will design, and start brain storming a structure for the 
               application. At the very minimum, have the idea of the way the application should look, and what it will do. 
@@ -22,7 +22,7 @@ Sprint reflection:
               must've been a bug. For the next sprint, Daniel will be our scrum master. We want to continue with our great team work and 
               communication along with the next sprint. 
 
-SPRINT 2: ------------------------------------------------------------------------------------------------------------------------------------
+SPRINT 2: -----------------------------------------------------------------------------------------------------------------
 Sprint dates: 
              3/26/24 - 4/1/24
 Sprint goals:
@@ -40,7 +40,7 @@ Team performance:
 
 Sprint reflection: After the sprint is over, describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
 
-SPRINT 3: ------------------------------------------------------------------------------------------------------------------------------------
+SPRINT 3: -----------------------------------------------------------------------------------------------------------------
 
 Sprint dates: 
 

@@ -24,3 +24,5 @@ Chord Craft on macOS will prioritize a sleek and intuitive user interface consis
 describe where and to what level your system needs to be reliable.
 
 Chord Craft must be highly reliable and stable on macOS to support critical music production workflows. The application should launch reliably and remain responsive during extended use. 
+
+[Home](https://github.com/nmsu-cs/project-swift-sorcerers/wiki)

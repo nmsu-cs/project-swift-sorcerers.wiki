@@ -60,4 +60,4 @@ Progress Tracking: Users can track the progress of each song from initial idea t
 User Interface: An intuitive user interface will facilitate easy navigation and use of the application, ensuring a smooth user experience.
 This version of Chord Craft will provide a foundational platform for music industry professionals to streamline their workflow and begin experiencing the benefits of improved organization and collaboration.
 
-
+[Home](https://github.com/nmsu-cs/project-swift-sorcerers/wiki)

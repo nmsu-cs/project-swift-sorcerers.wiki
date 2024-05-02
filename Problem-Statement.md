@@ -32,27 +32,27 @@ Given the unique challenges of organizing and managing music production projects
 
 Chord Craft's primary end users are individuals and teams within the music industry, including music producers, songwriters, musicians, and sound engineers. They possess a range of capabilities and face specific deficiencies in their current workflow, which Chord Craft aims to address.
 
-**Capabilities:**
+**Capabilities**
 
 * Creative Expertise: End users are proficient in music composition, production, and engineering, possessing a deep understanding of musical concepts and techniques.
 * Technical Proficiency: They are comfortable using digital tools and software relevant to music production, such as Digital Audio Workstations (DAWs) and audio plugins.
 * Project Management Knowledge: End users understand the importance of project management in music production, although they may lack specialized tools tailored to their needs.
 * Progress Tracking: End users can decide which files and projects are at what stage of music production.
 
-**Deficiencies:**
+**Deficiencies**
 
 * Organizational Challenges: End users often struggle with organizing and managing the vast amount of files and data associated with music production projects, leading to inefficiencies and confusion.
 * Time Constraints: The demanding nature of music production often leaves little time for administrative tasks, leading to a preference for streamlined and efficient workflow solutions.
 * Energy Drain: Disorganized project files and workflows can drain creative energy, hindering the ability to focus on the creative aspects of music production and leading to frustration and burnout.
 
 
-## Quantified Value Proposition:
+## Quantified Value Proposition
 Chord Craft streamlines music production workflows, reducing time spent on administrative tasks, while enhancing efficiency, resulting in an increase in project completion rates. By providing intuitive organization and progress tracking, Chord Craft boosts productivity and preserves creative energy, leading to an improvement in music quality and an increase in overall satisfaction among music industry professionals.
 
-## Product Core:
+## Product Core
 Chord Craft excels in providing a structured environment tailored specifically to the needs of music creation. Its intuitive categorization system based on tempo, genre, mood, and key enables seamless organization and retrieval of music files, significantly speeding up the creative workflow. With its focus on enhancing collaboration through real-time updates and feedback sharing, Chord Craft facilitates efficient project management, ensuring that professionals in the music industry can work seamlessly and effectively.
 
-**Minimum Viable Product (V1.0):**
+**Minimum Viable Product (V1.0)**
 The minimum viable product of Chord Craft will include the following core features:
 
 Song Organization: Users can categorize and label songs based on tempo, genre, mood, and key.

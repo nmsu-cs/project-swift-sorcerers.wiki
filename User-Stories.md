@@ -111,7 +111,7 @@ Acceptance test:
 
 Elaboration: Chord Craft facilitates seamless collaboration by allowing users to upload and send audio/midi files to collaborators. Users can easily upload files from their local storage and share them with collaborators within the Chord Craft platform. Once uploaded, the files are accessible to collaborators, who can download and use them for their projects. This functionality streamlines the exchange of music files between collaborators, enhancing productivity and collaboration efficiency.
 
-## 8. Color Themes (not yet implemented)
+## 8. Color Themes (partially implemented based on systems setting has light/dark themes)
 **As a** music producer/writer/musician, **I want** a way to change the color themes while looking at my projects **so that** it could be visually pleasing.
 
 Effort Estimation: 2 points

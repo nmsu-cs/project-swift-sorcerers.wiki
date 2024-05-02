@@ -15,15 +15,15 @@ Chord Craft is a music industry-focused project management system designed speci
 ## The Team Behind Chord Craft
 
 
-Bernie Macias:
+Bernie Macias: Hello, my name is Bernie Macias, my major is CS. I don’t mind writing in Java and I love spending time with family.
 
-Austin Martin:
+Austin Martin: Hi, my name is Austin Martin and I'm majoring in Computer Science. I enjoy creating and learning new projects and playing basketball on my free time.
 
-Juan Torres:
+Juan Torres: Hello, my name is Juan T, I am a computer science major. I have done some research related to ML and one time I found $20 in the ground on my way to work.
 
-Daniel Moreno:
+Daniel Moreno: Hello my name is Daniel Moreno, I’m majoring in Computer Science and I have an interest in software development.
 
-Shokhina Jalilova:
+Shokhina Jalilova: Hi, my name is Shokhina Jalilova and I'm a Computer Science and Mathematics double major. I'm involved with the Young Women in Computing club at NMSU.
 
 
 

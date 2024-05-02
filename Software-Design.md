@@ -7,10 +7,10 @@ The major classes in our ChordCraft project include:
 * MainView: This class displays the main interface for managing your music projects. This includes displaying project details and managing project data.
 * StartUpPage: Displays the startup page with options to create or open projects. Which includes handling user actions to create or open projects.
 
-These classes are not singleton classes, as there can be multiple instances of each, for example, creating multiple songs and projects.
+* These classes are not singleton classes, as there can be multiple instances of each, for example, creating multiple songs and projects.
 
 **Control Issues**
 
 * Threading: Our project does not currently use threading. However, it could be necessary for managing background tasks or operations in the future if it were to become a larger application.
-* External Communication: The project itself does not have significant external communication that affects control. In the future, features such as cloud storage integration would require communication with external services.
+* External Communication: The project itself does not have external communication that affects control. In the future, features such as cloud storage integration would require communication with external services.
 * User Interface Control: The project uses SwiftUI for the user interface which provides built-in mechanisms for handling user interactions and UI updates.

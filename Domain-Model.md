@@ -10,4 +10,12 @@
 
 To learn more about this one go to the [Software Design Page](https://github.com/nmsu-cs/project-swift-sorcerers/wiki/Software-Design)
 
+Used this website to make the diagrams: https://lucid.app/documents#/documents?folder_id=shared
+
+## Problem Domain
+We created Chord Craft to explore the parts of music creation that might have been lacking. We wanted to support the problem of musicians having an organized interface and application unlike any others we have seen.
+
+
+
+
 [Home](https://github.com/nmsu-cs/project-swift-sorcerers/wiki)

@@ -1,13 +1,13 @@
 ### Hardware & External Software Requirements
 what kind of hardware, operating system, and other software does your product require to run? Be realistic, if your product does not need a high-performance gaming PC, do not say that it does.
 
-Chord Craft will be developed natively for macOS using Xcode and Swift. Therefore, users will need compatible Apple hardware capable of running the latest version of macOS. This includes Mac desktops and laptops such as iMac, MacBook Pro, and Mac mini. Users should have macOS Catalina or later installed on their devices to ensure compatibility with the application. Additionally, users will need a stable internet connection to utilize cloud-based features such as project synchronization.
+Chord Craft will be developed natively for macOS using Xcode and Swift. Therefore, users will need compatible Apple hardware capable of running the latest version of macOS. This includes Mac desktops and laptops such as iMac, MacBook Pro, and Mac mini. Users should have macOS Catalina or later installed on their devices to ensure compatibility with the application.
 
 
 ### Security
 describe what level of security your product needs and describe particular information it might have that is sensitive; describe what kind of potential access points exist in your product that someone might use to hack it (e.g., does it receive network communication?).
 
-Not sure if we have security yet
+Only form of security Chord Craft has so far is that files will not be deleted when they are removed from the database.
 
 ### Performance
 describe reasonable user expectations of performance for your product.

@@ -1,4 +1,4 @@
-### This diagram follows the Model-View-ViewModel architecture (MVVM)
+### This UML diagram follows the Model-View-ViewModel architecture (MVVM)
 
 
 

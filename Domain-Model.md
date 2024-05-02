@@ -1,11 +1,13 @@
+
+## Beginning UML Diagram
 ### This UML diagram follows the Model-View-ViewModel architecture (MVVM)
-
-
-
-
 
 <img src="https://github.com/nmsu-cs/project-swift-sorcerers/assets/123407190/05c816da-e681-497b-8720-96163b3731bb" alt="alt text">
 
 
+## End UML Diagram
+<img width="518" alt="UML_Final" src="https://github.com/nmsu-cs/project-swift-sorcerers/assets/123361217/c4c6c3fa-0d83-4586-8a8e-94f4732eaf50">
+
+To learn more about this one go to the [Software Design Page](https://github.com/nmsu-cs/project-swift-sorcerers/wiki/Software-Design)
 
 [Home](https://github.com/nmsu-cs/project-swift-sorcerers/wiki)

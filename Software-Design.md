@@ -1,3 +1,7 @@
+
+<img width="518" alt="Screenshot 2024-05-02 at 12 55 45 PM" src="https://github.com/nmsu-cs/project-swift-sorcerers/assets/122950600/5f39c6ac-7a0d-4c0b-8fad-61bee92533fe">
+
+
 **Class-Level Design**
 
 The major classes in our project ChordCraft included:

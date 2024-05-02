@@ -127,7 +127,7 @@ Acceptance test:
 Elaboration: Chord Craft offers users the flexibility to customize their visual experience by providing options to change color themes. Users can easily switch between different color themes by clicking buttons within the platform. This functionality allows users to personalize their workspace according to their preferences, creating a visually pleasing environment for managing their music projects. Whether users prefer light or dark themes or have specific color preferences, Chord Craft provides options to accommodate diverse user preferences.
 
 
-
+[Home](https://github.com/nmsu-cs/project-swift-sorcerers/wiki)
 
 
 

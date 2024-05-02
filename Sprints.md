@@ -52,3 +52,6 @@ Sprint velocity: After the sprint is over, add up and report the total number of
 Team performance: After the sprint is over, describe what each team member contributed, and give a rough estimate of the percentage of contribution they made; all team members' percentages must add up to 100.
 
 Sprint reflection: After the sprint is over, describe what went well in the sprint, and what did not go well. Also describe any changes to work habits and management that you will make for the next sprint.
+
+
+[Home](https://github.com/nmsu-cs/project-swift-sorcerers/wiki)

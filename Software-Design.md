@@ -1,13 +1,13 @@
 **Class-Level Design**
 
-The major classes in our ChordCraft project include:
+The major classes in our project ChordCraft included:
 * Song: Represents a music project with attributes such as a title, tempo, genre, key, star rating, notes, and stage. The responsibilities for this class includes storing and managing information about a song.
 * Project: This class represents the collection of songs. It contains attributes like the project names and the song itself. The responsibilities include managing a group of songs within the project.
 * ListView: Provides a list of options and projects for navigation. This includes displaying options and handling different selections.
 * MainView: This class displays the main interface for managing your music projects. This includes displaying project details and managing project data.
 * StartUpPage: Displays the startup page with options to create or open projects. Which includes handling user actions to create or open projects.
 
-* These classes are not singleton classes, as there can be multiple instances of each, for example, creating multiple songs and projects.
+These classes are not singleton classes, as there can be multiple instances of each, for example, creating multiple songs and projects.
 
 **Control Issues**
 

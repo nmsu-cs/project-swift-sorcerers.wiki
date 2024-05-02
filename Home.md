@@ -29,9 +29,15 @@ Shokhina Jalilova: Hi, my name is Shokhina Jalilova and I'm a Computer Science a
 
 ### Other Pages:
 [Problem Statement](https://github.com/nmsu-cs/project-swift-sorcerers/wiki/Problem-Statement)
+
 [User Stories](https://github.com/nmsu-cs/project-swift-sorcerers/wiki/User-Stories)
+
 [Domain Model](https://github.com/nmsu-cs/project-swift-sorcerers/wiki/Domain-Model)
+
 [Sprints](https://github.com/nmsu-cs/project-swift-sorcerers/wiki/Sprints)
+
 [Nonfunctional Requirements](https://github.com/nmsu-cs/project-swift-sorcerers/wiki/Nonfunctional-Requirements)
+
 [Software Design](https://github.com/nmsu-cs/project-swift-sorcerers/wiki/Software-Design)
+
 [Verification and Validation](https://github.com/nmsu-cs/project-swift-sorcerers/wiki/Verification-and-Validation)

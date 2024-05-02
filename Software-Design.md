@@ -14,3 +14,5 @@ These classes are not singleton classes, as there can be multiple instances of e
 * Threading: Our project does not use threading. However, it could be necessary for managing background tasks or operations in the future if it were to become a larger application.
 * External Communication: The project itself does not have external communication that affects control. In the future, features such as cloud storage integration would require communication with external services.
 * User Interface Control: The project uses SwiftUI for the user interface which provides built-in mechanisms for handling user interactions and UI updates.
+
+[Home](https://github.com/nmsu-cs/project-swift-sorcerers/wiki)

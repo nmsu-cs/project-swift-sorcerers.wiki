@@ -27,7 +27,7 @@ Shokhina Jalilova: Hi, my name is Shokhina Jalilova and I'm a Computer Science a
 
 
 
-### Other Pages:
+## Other Pages:
 [Problem Statement](https://github.com/nmsu-cs/project-swift-sorcerers/wiki/Problem-Statement)
 
 [User Stories](https://github.com/nmsu-cs/project-swift-sorcerers/wiki/User-Stories)

@@ -7,7 +7,7 @@ People working in the music industry, such as music producers, songwriters, musi
 
 Chord Craft offers a structured environment that specifically caters to the needs of music creation, unlike general project management tools or the rudimentary method of folder organization on a hard drive. By providing categorization based on tempo, genre, mood, and key, it allows for an intuitive sorting method that can significantly speed up the search for particular tracks or ideas. This specificity is key to streamlining the creative workflow.
 
-**Enhancing Collaboration**
+**Enhancing Collaboration (not yet implemented)**
 
 Music production often involves collaboration between multiple stakeholders, including artists, producers, and engineers. Chord Craft's project management system can facilitate seamless collaboration, allowing team members to access and update the status of different tracks, share feedback, and make revisions in real-time. This level of coordination is hard to achieve with traditional file storage methods.
 

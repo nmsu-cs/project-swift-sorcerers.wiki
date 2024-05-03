@@ -1,5 +1,6 @@
-Sprint 1: -----------------------------------------------------------------------------------------------------------------
-Sprint dates: 3/18/24 - 3/26/24
+## Sprint 1:
+**Sprint dates: 3/18/24 - 3/26/24**
+
 Sprint goals: Our goals are to solidify our decision on what application we will design and start brain storming a structure for the 
               application, front and back end. At the very minimum, have the idea of the way the application should look, how it will work, 
               and what it will do. 
@@ -24,9 +25,10 @@ Sprint reflection:
 
 
 
-SPRINT 2: -----------------------------------------------------------------------------------------------------------------
-Sprint dates: 
-             3/26/24 - 4/1/24
+## SPRINT 2:
+**Sprint dates: 
+             3/26/24 - 4/1/24**
+
 Sprint goals:
              For this sprint, we now want to add features to our landing page, such as logo, more buttons, and maybe split the landing page 
              into two sections, one for the button and logo, the other for existing projects. We'd also like to upgrade the data base to where   
@@ -50,9 +52,10 @@ Sprint reflection: This sprint went very well. Some issues were that our landing
                    sprint goals, or at least attempt. 
 
 
-SPRINT 3: -----------------------------------------------------------------------------------------------------------------
+## SPRINT 3:
 
-Sprint dates: 4/1/24 - 4/8/24
+**Sprint dates: 4/1/24 - 4/8/24**
+
 
 Sprint goals: 
              For this sprint, we want to make the dashboard a lot nicer, be able to add up to 5 folders in each column. We would also like to, 
@@ -76,9 +79,10 @@ Sprint reflection:
 
 
 
-SPRINT 4: -----------------------------------------------------------------------------------------------------------------
+## SPRINT 4:
 
-Sprint dates: 4/8/24 - 4/20/24 
+**Sprint dates: 4/8/24 - 4/20/24**
+
 
 Sprint goals: 
              Now that we have a solid foundation with a nice looking application, and a great file adder, we want to now be able to merge the 
@@ -105,9 +109,10 @@ Sprint reflection:
             have going on. 
 
 
-SPRINT 4: -----------------------------------------------------------------------------------------------------------------
+## SPRINT 5:
 
-Sprint dates: 4/20/24 - 5/1/24 
+**Sprint dates: 4/20/24 - 5/1/24**
+
 
 Sprint goals: 
              For sprint 5, want to be able to add an audio file to the added files where we can actually click on the song and play 

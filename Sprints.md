@@ -1,4 +1,4 @@
-## Sprint 1:
+## SPRINT 1:
 **Sprint dates: 3/18/24 - 3/26/24**
 
 Sprint goals: Our goals are to solidify our decision on what application we will design and start brain storming a structure for the 
